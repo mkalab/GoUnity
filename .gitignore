@@ -1,0 +1,42 @@
+﻿# Unity
+Go_unity/[Ll]ibrary/
+Go_unity/[Tt]emp/
+Go_unity/[Ll]ogs/
+Go_unity/[Oo]bj/
+Go_unity/[Bb]uild/
+Go_unity/[Bb]uilds/
+Go_unity/[Uu]serSettings/
+Go_unity/.vs/
+Go_unity/.idea/
+Go_unity/*.csproj.user
+Go_unity/*.suo
+Go_unity/*.user
+Go_unity/Assets/AssetStoreTools*
+
+# ASP.NET Core
+GoServer/bin/
+GoServer/obj/
+GoServer/appsettings.json
+GoServer/appsettings.Development.json
+GoServer/secrets.json
+GoServer/.vs/
+GoServer/.idea/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Local secrets
+.env
+.env.*
+".env.local"

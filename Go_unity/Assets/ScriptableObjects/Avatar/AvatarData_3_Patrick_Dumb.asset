@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16cba63a3c203404d98875f983f2f2d8, type: 3}
+  m_Name: AvatarData_3_Patrick_Dumb
+  m_EditorClassIdentifier: 
+  avatarId: 3
+  largeAvatarSprite: {fileID: 21300000, guid: 502d8b9451f3e2f49b547bfd79dc76e0, type: 3}
+  smallAvatarSprite: {fileID: 21300000, guid: 21c57ea75f0a6784dbe5280c13420c1f, type: 3}
+  nameCharText: Dumb Patrick
+  conditionText: Ragebait 20 players

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16cba63a3c203404d98875f983f2f2d8, type: 3}
+  m_Name: AvatarData_2_Marshall_Writting
+  m_EditorClassIdentifier: 
+  avatarId: 2
+  largeAvatarSprite: {fileID: 21300000, guid: 56267a7d8c0fc1749867a2ce8e11312d, type: 3}
+  smallAvatarSprite: {fileID: 21300000, guid: 7c4aab0b6bcc24645bbb6be48c25983f, type: 3}
+  nameCharText: Marshall D.Tech
+  conditionText: Ragebait 5 players
